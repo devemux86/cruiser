@@ -20,12 +20,12 @@ Customizable navigation:
 - Customize the navigation screen and feature panels
 - Record and store your trips with accurate statistics
 
-Other powerful features:
+Powerful features:
 - Offline maps from Mapsforge, OpenAndroMaps, Freizeitkarte
 - Search offline for points of interest of any type
 - Store your favorites, routes, tracks and change their appearance (Garmin icons)
 - Connect external devices and assign their keys to operate the application
-- Customize everything to your style with many configuration options
+- Glove friendly user interface with many configuration options
 
 If you like this application, please tell others about it! 💕 💕
 
